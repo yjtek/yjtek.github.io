@@ -17,16 +17,16 @@ float_logo: true # true, false (default)
 # blog cover
 cover: "/assets/images/cA4aKEIPQrerBnp1yGHv_IMG_9534-3-2.jpg"
 
-name: 'Dirk Fabisch'
-author: 'Dirk Fabisch'
-author_image: "/assets/images/author.jpg"
+name: 'YJ'
+author: 'YJ'
+author_image: "/assets/images/aue4635ee27e044fb5bb4595c66b78627bthor.png"
 
 paginate:	5
 
-url: "http://myblog.***.***" # the base hostname & protocol for your site
-baseurl: ""
+#url: "http://myblog.***.***" # the base hostname & protocol for your site
+#baseurl: ""
 #used to display twitter cards
-twitter_handle: '@dirkfabisch'
+#twitter_handle: '@yjtek1'
 
 #fill in disqus shortname to use disqus
 #disqus: disqus-shortname
@@ -50,7 +50,7 @@ social:
 #    share_link: "&amp;u="
 
   - icon:	github
-    url:	https://github.com/dirkfabisch
+    url:	https://github.com/yjtek
     desc:	Fork me on github
     share_url:
     share_title:
