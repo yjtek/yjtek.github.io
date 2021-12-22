@@ -4,9 +4,9 @@ gems:
   - jekyll-paginate
 
 # Site settings
-title: "YJ's Blog"
+title: "yj's blog"
 description: > # this means to ignore newlines until "email:"
-   Much wow
+   
 
 # email: yongjian.tek@gmail.com
 #blog logo
