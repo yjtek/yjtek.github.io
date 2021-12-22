@@ -35,12 +35,12 @@ paginate:	5
 
 # social icons and sharing options
 social:
-  - icon:	twitter
-    url:	https://twitter.com/dirkfabisch
-    desc: Follow me on twitter
-    share_url: http://twitter.com/share
-    share_title: ?text=
-    share_link: "&amp;url="
+  # - icon:	twitter
+  #   url:	https://twitter.com/dirkfabisch
+  #   desc: Follow me on twitter
+  #   share_url: http://twitter.com/share
+  #   share_title: ?text=
+  #   share_link: "&amp;url="
 
 #  - icon:	facebook
 #    url:	https://facebook.com/???
@@ -51,7 +51,14 @@ social:
 
   - icon:	github
     url:	https://github.com/yjtek
-    desc:	Fork me on github
+    desc:	
+    share_url:
+    share_title:
+    share_link:
+
+  - icon:	linkedin
+    url:	https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile
+    desc:	Let's chat!
     share_url:
     share_title:
     share_link:
