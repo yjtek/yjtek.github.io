@@ -10,15 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-<!---
-```R
-library(tidyverse)
-library(gridExtra)
-library(kableExtra)
-options(kableExtra.html.bsTable = T)
-```
--->
-
 *Adapted from [Emily Robinson](https://hookedondata.org/pokemon-type-combinations/). Data from [robinsones](https://github.com/robinsones/pokemon-chart/blob/master/chart.csv).*
 
 ### Introduction

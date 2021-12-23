@@ -10,18 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-<!---
-```R
-library(tidyverse)
-library(gridExtra)
-library(kableExtra)
-options(kableExtra.html.bsTable = T)
-library(knitr)
-library(IRdisplay)
-library(ggpubr)
-```
--->
-
 *Reproduced from [Fabian Dablander](https://fabiandablander.com/r/Spurious-Correlation.html)*
 
 ### Introduction
