@@ -192,13 +192,13 @@ metropolis_algo_multiDim(student_results, proposed_mu = 10, proposed_sigma = 100
 
 
     
-![png](assets/article_images/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_files/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_4_0.png)
+![png](/assets/article_images/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_files/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_4_0.png)
     
 
 
 
     
-![png](assets/article_images/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_files/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_4_1.png)
+![png](/assets/article_images/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_files/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_4_1.png)
     
 
 
@@ -280,7 +280,7 @@ de_data[[2]] %>%
 
 
     
-![png](assets/article_images/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_files/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_6_1.png)
+![png](/assets/article_images/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_files/2020-03-04-markov-chain-monte-carlo-mcmc-differential-evolution_6_1.png)
     
 
 
