@@ -10,12 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-<!---
-```R
-library(tidyverse)
-```
--->
-
 *Based on "A simple introduction to Markov Chain Monte–Carlo sampling" by [Ravenzwaaij et al.](https://link.springer.com/content/pdf/10.3758%2Fs13423-016-1015-8.pdf):*
 
 ### Introduction
