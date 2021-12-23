@@ -70,7 +70,7 @@ Let's address the first problem by drawing out the possible space of solutions. 
 </table>
 <br>
 
-Having been told that one of the two children is a girl, that leaves only possibilities 2, 3, and 4. $$\frac{1}{3}$$ of these cases will have a girl as the unknown child, and $$\frac{2}{3}$$ will have a boy. So the answer to our first question is not 50% as we first intuited, but 33%! Let's confirm this via simulation:
+Having been told that one of the two children is a girl, that leaves only possibilities 2, 3, and 4. $\frac{1}{3}$ of these cases will have a girl as the unknown child, and $\frac{2}{3}$ will have a boy. So the answer to our first question is not 50% as we first intuited, but 33%! Let's confirm this via simulation:
 
 
 ```R
