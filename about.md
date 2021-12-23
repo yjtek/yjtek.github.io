@@ -4,5 +4,5 @@ title: About
 permalink: /about/
 ---
 
-Yong Jian is a data scientist at [Grab](https://www.grab.com/sg/), where he works on quantifying credit risk. This blog documents his daily confusion one post at a time.  
+Yong Jian is a data scientist at [Grab](https://www.grab.com/sg/), where he works on quantifying credit risk. This blog documents his learning journey one confusing post at a time.  
 
