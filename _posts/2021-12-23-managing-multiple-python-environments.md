@@ -13,10 +13,6 @@ First, we see what python version we're currently using, and where it is located
 !which python
 ```
 
-    /Users/yongjian.tek/.pyenv/shims/python
-
-
-
 ```python
 !python -V
 ```
