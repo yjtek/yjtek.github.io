@@ -58,6 +58,7 @@ chart
 	<tr><td>Fairy   </td><td>1</td><td>0.5</td><td>1.0</td><td>1.0</td><td>1.0</td><td>1.0</td><td>2.0</td><td>0.5</td><td>1.0</td><td>1.0</td><td>1.0</td><td>1.0</td><td>1.0</td><td>1.0</td><td>2.0</td><td>2.0</td><td>0.5</td><td>1.0</td></tr>
 </tbody>
 </table>
+<br>
 
 
 
@@ -99,7 +100,7 @@ mostUseful
 	<tr><td>Fairy   </td><td>19.5</td><td>17.5</td></tr>
 </tbody>
 </table>
-
+<br>
 
 
 A cursory analysis will already tell us which types are most useful. If we are willing to ignore the distribution of the scores, we can simply find all types where attack dealt exceeds the baseline, and the attack received is below the baseline.
@@ -123,6 +124,7 @@ mostUseful %>%
 	<tr><td>Fairy</td><td>19.5</td><td>17.5</td></tr>
 </tbody>
 </table>
+<br>
 
 
 
@@ -166,7 +168,7 @@ chartLong
 	<tr><td>Normal  </td><td>0</td></tr>
 </tbody>
 </table>
-
+<br>
 
 
 To form the best combination of 6, and lacking some sort of prior about what that combination should be, we rely on good old fashioned brute forcing. Using `combn()`, we get a dataframe where every column is 1 combination. Using the base dataframe, we change the values such that super effective attacks are reflected as 1s in the matrix, and everything else is reflected as 0.
@@ -206,7 +208,7 @@ super_effective_m #if super-effective, return 1. Otherwise return 0
 	<tr><th scope=row>Fairy</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
 </tbody>
 </table>
-
+<br>
 
 
 Now we have an 18x18 matrix with 1s where attacks are super effective, a 6x18564 matrix of possible combinations of 6 pokemon teams.<sup id="a1">[1](#f1)</sup>. To work with this, we define a function that takes in each combination of pokemon types (every column of `combinations`), and sums the number of types the combination is super effective against. We find the types that appear in the most number of "best combinations".
@@ -251,7 +253,7 @@ strongest_teams %>%
 	<tr><td>Steel   </td><td> 2</td></tr>
 </tbody>
 </table>
-
+<br>
 
 We can now see the pokemon types that are needed for the maximum possible super-effective team combination. (you cannot run away from having a ground type)
 
@@ -291,7 +293,7 @@ super_effective_m[,strongestTeamIndex]
 	<tr><th scope=row>Fairy</th><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
 </tbody>
 </table>
-
+<br>
 
 
 
@@ -304,6 +306,7 @@ best_combos_subset <- combinations[, super_effective_results_subset == max(super
 dim(best_combos_subset)
 ```
 > 6 x 396
+<br>
 
 Clearly, when you have a fixed team of only 6 to counter, there are a lot more possible "optimal" combinations. The point is to see if you have the optimal 10 among the 396 combinations identified.
 
