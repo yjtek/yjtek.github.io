@@ -10,9 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-### Markdown Syntax: A quick overview
-<br>
-
 This is the first post, just to get familiar with Markdown syntax and options. I've thrown together a quick reference table for text formating in markdown. Will add on to it over time if needed, but for now this is adapted from the [cheatsheet](https://rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf) put together by RStudio.
 <br><br>
 

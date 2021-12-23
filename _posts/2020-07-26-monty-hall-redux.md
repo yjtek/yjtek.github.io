@@ -10,10 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-*Adapted from [Drew Dickson](https://www.albertbridgecapital.com/post/heads-i-win-2).*
-
-### Introduction
-
 I took a bit of a hiatus from this blogging thing due to the on-going prep work for my Tensorflow certification. Came across this pseudo Monty Hall problem, and the results are so delightfully unintuitive that I thought I should do a quick post to celebrate this.
 
 ### Problem set up
@@ -112,3 +108,5 @@ families %>%
 Notice how the difference between problems 1 and 2 is minimal. The only additional information you get is that it is the first child that is female. Even though this provides us useful information that affects our probability space, it is counter-intuitive that this additional information is even related to the probability of the second child's gender, and is hence discarded!
 
 The takeaway here is that our statistical intuition is a tricky beast to control, so we need to be quite careful about how we draw conclusions in the course of work. A simple case where you can exploit this intuitive failing is by a simple coin flip bet. Flip 2 coins, reveal that one of them comes up heads, and take bets on the probability that the other comes up heads as well. At the "fair" odds of 2:1, you'll be netting a pretty solid profit margin. (:
+
+*Adapted from [Drew Dickson](https://www.albertbridgecapital.com/post/heads-i-win-2).*

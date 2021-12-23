@@ -10,10 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-*Based on a blog post by [Jake VanderPlas](http://jakevdp.github.io/blog/2018/09/13/waiting-time-paradox/)*
-
-### Introduction
-
 Bit of a lighter post after the MCMC series. Came across this article on the waiting time paradox, and I thought it would be a good chance to dosomething light-hearted amidst this COVID outbreak.
 
 We all know that gnawing irritation we feel when, somehow, things are not as rosy as advertised. Bus schedules say that buses come every 10 minutes on average, but why does it always feel like you just missed the bus? Schools say that their average class size is around 20, but how do you always end up in a sardine-packed class? Why do your friends on Facebook always have more friends than you do?
@@ -121,3 +117,5 @@ Like the class size example above, this result arises because you have a higher 
 
 ### Conclusion
 This was a really interesting result to me, because it's a prime example of how our statistical heuristics can end up working horrendously. Yes, I know that bus arrivals don't actually follow a uniform distribution, but I found this instructive an example to illustrate the problem of our heuristics in statistical reasoning.
+
+*Based on a blog post by [Jake VanderPlas](http://jakevdp.github.io/blog/2018/09/13/waiting-time-paradox/)*

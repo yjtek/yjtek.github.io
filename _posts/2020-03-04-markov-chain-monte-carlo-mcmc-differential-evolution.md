@@ -10,10 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-*Based on "A simple introduction to Markov Chain Monte–Carlo sampling" by [Ravenzwaaij et al.](https://link.springer.com/content/pdf/10.3758%2Fs13423-016-1015-8.pdf), and blog post by [Pablo R. Mier](https://pablormier.github.io/2017/09/05/a-tutorial-on-differential-evolution-with-python/)*
-
-### Introduction
-
 In two previous blog posts, we covered the basics of MCMC and 2 common implementations - [Metropolis-Hastings Algorithm](/2020/03/01/markov-chain-monte-carlo-mcmc-metropolis-hastings/) <sup id="a1">[1](#f1)</sup>, and [Gibbs Sampling](/2020/03/03/markov-chain-monte-carlo-mcmc-gibbs-sampling/). In this post, I will discuss the last algorithm discussed in the Ravenzwaaij paper cited above - Differential Evolution (DE).
 
 ### Motivation for DE?
@@ -285,3 +281,5 @@ Overall, the main idea behind DE that vector differences help to orient the dire
 
 
 <b id="f1">1</b> Start here if you're new to this! [↩](#a1)
+
+*Based on "A simple introduction to Markov Chain Monte–Carlo sampling" by [Ravenzwaaij et al.](https://link.springer.com/content/pdf/10.3758%2Fs13423-016-1015-8.pdf), and blog post by [Pablo R. Mier](https://pablormier.github.io/2017/09/05/a-tutorial-on-differential-evolution-with-python/)*

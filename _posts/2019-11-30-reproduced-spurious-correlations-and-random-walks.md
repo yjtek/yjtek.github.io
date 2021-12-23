@@ -10,10 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-*Reproduced from [Fabian Dablander](https://fabiandablander.com/r/Spurious-Correlation.html)*
-
-### Introduction
-
 This short post will explore the implications of random walk processes in inducing spurious correlations and false positives in hypothesis testing. 
 
 Recall that an AR series generally takes the following form:  
@@ -414,3 +410,5 @@ dat %>%
 ...leading to a much larger proportion of false positives!
 
 <b id="f1">1</b> Note that the regression coefficient is NOT the same as the  simple correlation. Recall that in a $$y = \alpha + \beta x + \epsilon$$ setting, $$\beta = cor(x,y)\cdot \frac{SD(y)}{SD(x)}$$ [↩](#a1)
+
+*Reproduced from [Fabian Dablander](https://fabiandablander.com/r/Spurious-Correlation.html)*

@@ -10,10 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-*Based on "A simple introduction to Markov Chain Monte–Carlo sampling" by [Ravenzwaaij et al.](https://link.springer.com/content/pdf/10.3758%2Fs13423-016-1015-8.pdf):*
-
-### Introduction
-
 In an [earlier post](/2020/03/01/markov-chain-monte-carlo-mcmc-metropolis-hastings/), I discussed the basic idea of MCMC methods, and provided an overview of the Metropolis algorithm. In this section, I'll jump straight into the motivation for Gibbs Sampling, and an overview of how the algorithm works.
 
 ### What is the point of Gibbs Sampling if we already know the Metropolis algorithm?
@@ -186,3 +182,5 @@ It's clear how the two sampling algorithms differ in their accept-reject procedu
 In this post, we covered the motivation for more complex sampling methodologies like Gibbs sampling in dealing with cases where the sampled parameters are correlated. In the next post, I will discuss another methodology used in these sampling methods - differential evolution.
 
 <b id="f1">1</b> See this set of [notes](http://www2.stat.duke.edu/~rcs46/modern_bayes17/lecturesModernBayes17/lecture-7/07-gibbs.pdf) on Gibbs sampling for more details [↩](#a1)
+
+*Based on "A simple introduction to Markov Chain Monte–Carlo sampling" by [Ravenzwaaij et al.](https://link.springer.com/content/pdf/10.3758%2Fs13423-016-1015-8.pdf):*
