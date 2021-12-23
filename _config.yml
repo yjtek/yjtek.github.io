@@ -2,7 +2,6 @@
 gems:
   - jemoji
   - jekyll-paginate
-permalink: /:title
 markdown: kramdown
 
 # Site settings
