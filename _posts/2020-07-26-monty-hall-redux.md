@@ -10,15 +10,6 @@ comments: true
 author: Yong Jian
 ---
 
-<!---
-```R
-library(tidyverse)
-library(gridExtra)
-library(kableExtra)
-options(kableExtra.html.bsTable = T)
-```  
--->
-
 *Adapted from [Drew Dickson](https://www.albertbridgecapital.com/post/heads-i-win-2).*
 
 ### Introduction
