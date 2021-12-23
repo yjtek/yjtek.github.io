@@ -66,7 +66,7 @@ ggplot() +
 
 
     
-![png](./assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_3_1.png)
+![png](/assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_3_1.png)
     
 
 
@@ -159,7 +159,7 @@ mu_frequentist %>%
 
 
     
-![png](./assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_9_0.png)
+![png](/assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_9_0.png)
     
 
 
@@ -184,7 +184,7 @@ mu_frequentist %>%
 
 
     
-![png](./assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_11_0.png)
+![png](/assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_11_0.png)
     
 
 
@@ -271,13 +271,13 @@ mu_frequentist_multiDim %>%
 
 
     
-![png](./assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_13_0.png)
+![png](/assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_13_0.png)
     
 
 
 
     
-![png](./assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_13_1.png)
+![png](/assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_13_1.png)
     
 
 
@@ -306,7 +306,7 @@ mu_optimist_multiDim %>%
 
 
     
-![png](./assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_15_0.png)
+![png](/assets/article_images/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_files/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings_15_0.png)
     
 
 
