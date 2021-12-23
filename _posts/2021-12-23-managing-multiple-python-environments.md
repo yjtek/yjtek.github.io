@@ -1,5 +1,3 @@
-*Reference: [realpython article](https://realpython.com/intro-to-pyenv/#virtual-environments-and-pyenv)*
-
 ### Introduction
 
 One of the more annoying issues to deal with when juggling several projects is the need to deal with version dependencies. This is a huge issue because the more distinct packages you deal with, the more tangled the dependencies become. And this grows and coalesces into a Gordian knot-esque situation, until you finally wreck your python installation and potentially your OS along with it.
@@ -156,17 +154,4 @@ Activating the new environment is trivial, and you can then do the usual `pip in
 
 This was a relatively short post after a long hiatus, but this hope this will be helpful to anyone who has run into the same issues as I have juggling multiple environments and dependencies! 
 
-
-```python
-
-```
-
-
-```python
-
-```
-
-
-```python
-
-```
+*Reference: [realpython article](https://realpython.com/intro-to-pyenv/#virtual-environments-and-pyenv)*
