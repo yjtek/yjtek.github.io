@@ -8,7 +8,6 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
-math_engine: mathjax
 ---
 
 <!---
