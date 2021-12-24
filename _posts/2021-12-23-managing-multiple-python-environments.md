@@ -12,10 +12,10 @@ First, we see what python version we're currently using, and where it is located
 ```bash
 !python -V
 ```
-<div style="background-color: rgb(50, 50, 50);">
-``
+<div style="background-color: rgb(227, 227, 227);">
+```
 Python 3.8.5
-``
+```
 </div>
 
 
