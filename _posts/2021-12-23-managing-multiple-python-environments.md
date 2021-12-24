@@ -19,20 +19,20 @@ Python 3.8.5
 Having determined what version of python we are working with, we next want to know what other installations are available as options.
 
 
-```python
+```bash
 !pyenv install --list | grep "3.9"
 ```
-```python
-      3.9.0
-      3.9-dev
-      3.9.1
-      3.9.2
-      3.9.3
-      3.9.4
-      3.9.5
-      miniconda-3.9.1
-      miniconda3-3.9.1
-      miniconda3-3.9-4.9.2
+```
+  3.9.0
+  3.9-dev
+  3.9.1
+  3.9.2
+  3.9.3
+  3.9.4
+  3.9.5
+  miniconda-3.9.1
+  miniconda3-3.9.1
+  miniconda3-3.9-4.9.2
 ```
 
 Let's try installing the latest 2 versions, Python 3.9.4 and 3.9.5
