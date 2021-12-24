@@ -4,7 +4,7 @@ title: Managing multiple python environments
 categories: []
 tags: []
 description: Managing multiple python environments using pyenv
-published: true
+published: false
 fullview: false
 comments: true
 author: Yong Jian
