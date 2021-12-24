@@ -9,10 +9,10 @@ This is where environment management tools like `pyenv` come in, and this post w
 First, we see what python version we're currently using, and where it is located in our system
 
 
-```python
+```bash
 !python -V
 ```
-```python
+```
 Python 3.8.5
 ```
 
@@ -38,27 +38,27 @@ Having determined what version of python we are working with, we next want to kn
 Let's try installing the latest 2 versions, Python 3.9.4 and 3.9.5
 
 
-```python
+```bash
 !pyenv install 3.9.4 --f
 !pyenv install 3.9.5 --f
 ```
+```
+python-build: use openssl@1.1 from homebrew
+python-build: use readline from homebrew
+Downloading Python-3.9.4.tar.xz...
+-> https://www.python.org/ftp/python/3.9.4/Python-3.9.4.tar.xz
+Installing Python-3.9.4...
+python-build: use readline from homebrew
+python-build: use zlib from xcode sdk
+Installed Python-3.9.4 to /Users/yongjian.tek/.pyenv/versions/3.9.4
 
-    python-build: use openssl@1.1 from homebrew
-    python-build: use readline from homebrew
-    Downloading Python-3.9.4.tar.xz...
-    -> https://www.python.org/ftp/python/3.9.4/Python-3.9.4.tar.xz
-    Installing Python-3.9.4...
-    python-build: use readline from homebrew
-    python-build: use zlib from xcode sdk
-    Installed Python-3.9.4 to /Users/yongjian.tek/.pyenv/versions/3.9.4
-    
-    python-build: use openssl@1.1 from homebrew
-    python-build: use readline from homebrew
-    Installing Python-3.9.5...
-    python-build: use readline from homebrew
-    python-build: use zlib from xcode sdk
-    Installed Python-3.9.5 to /Users/yongjian.tek/.pyenv/versions/3.9.5
-    
+python-build: use openssl@1.1 from homebrew
+python-build: use readline from homebrew
+Installing Python-3.9.5...
+python-build: use readline from homebrew
+python-build: use zlib from xcode sdk
+Installed Python-3.9.5 to /Users/yongjian.tek/.pyenv/versions/3.9.5
+``` 
 
 
 
@@ -66,17 +66,17 @@ Let's try installing the latest 2 versions, Python 3.9.4 and 3.9.5
 # !ls ~/.pyenv/versions/
 !pyenv versions
 ```
-
-      system
-    * 3.8.5 (set by /Users/yongjian.tek/Desktop/.python-version)
-      3.9.4
-      3.9.5
-
+```
+  system
+* 3.8.5 (set by /Users/yongjian.tek/Desktop/.python-version)
+  3.9.4
+  3.9.5
+```
 
 As with installation, removing versions is also trivial. There are 2 ways of doing this, though using the `pyenv uninstall` approach will almost certainly save you the grief of removing something accidentally.
 
 
-```python
+```bash
 # !rm -rf ~/.pyenv/versions/3.9.4
 !pyenv uninstall 3.9.4
 ```
@@ -86,7 +86,7 @@ You can set the global default for Python using pyenv. In most cases, you will w
 Beyond this default, `pyenv` also allows you to specify if you wish to use a specific version of python locally, or simply for a specific shell session
 
 
-```python
+```bash
 !pyenv global 3.9.5
 # !pyenv local 3.9.5
 # !pyenv shell 3.9.5
@@ -99,18 +99,18 @@ Of course, the strength of pyenv goes beyond being able to download multiple ver
 Notice how, although the default global python version is 3.9.5, we are able to create a 3.8.5 specific environment in just 1 line!
 
 
-```python
+```bash
 !pyenv versions
 ```
+```
+  system
+  3.8.5
+  3.9.4
+* 3.9.5 (set by /Users/yongjian.tek/Desktop/yjtek.github.io/_jupyter/.python-version)
+```
 
-      system
-      3.8.5
-      3.9.4
-    * 3.9.5 (set by /Users/yongjian.tek/Desktop/yjtek.github.io/_jupyter/.python-version)
 
-
-
-```python
+```bash
 !pyenv virtualenv 3.8.5 some_older_project
 ```
 
@@ -120,7 +120,7 @@ Notice how, although the default global python version is 3.9.5, we are able to 
 
 
 
-```python
+```bash
 !pyenv versions
 ```
 
@@ -135,7 +135,7 @@ Notice how, although the default global python version is 3.9.5, we are able to 
 Activating the new environment is trivial, and you can then do the usual `pip install` commands without fear of messing up external dependencies!
 
 
-```python
+```bash
 !pyenv activate some_older_project
 !pyenv deactivate
 ```
