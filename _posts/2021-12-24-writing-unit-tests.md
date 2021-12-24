@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Writing Unit Tests
+title: Basic unit testing
 categories: []
 tags: []
 description: Basics of unit testing with unittest
