@@ -40,9 +40,9 @@ def divide(x,y):
     raise ValueError('Cannot divide by 0')
   return(x/y)
 ```
-
-    Overwriting ../assets/data/2021-12-15-writing-unit-tests/calc.py
-
+```
+> Overwriting ../assets/data/2021-12-15-writing-unit-tests/calc.py
+```
 
 We want to write a .py script that can be used to test each of these functions; and this is included below. We use the `unittest` module to help us with our testing.
 
@@ -87,21 +87,21 @@ class test_calc(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 ```
-
-    Writing ../assets/data/2021-12-15-writing-unit-tests/test_calc.py
-
+```
+> Writing ../assets/data/2021-12-15-writing-unit-tests/test_calc.py
+```
 
 
 ```python
 !python ../assets/data/2021-12-15-writing-unit-tests/test_calc.py
 ```
-
-    ....
-    ----------------------------------------------------------------------
-    Ran 4 tests in 0.000s
-    
-    OK
-
+```
+> ....
+> ----------------------------------------------------------------------
+> Ran 4 tests in 0.000s
+> 
+> OK
+```
 
 ### Conclusion
 
