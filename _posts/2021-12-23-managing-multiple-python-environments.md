@@ -10,15 +10,11 @@ First, we see what python version we're currently using, and where it is located
 
 
 ```python
-!which python
-```
-
-```python
 !python -V
 ```
-
-    Python 3.8.5
-
+```python
+Python 3.8.5
+```
 
 Having determined what version of python we are working with, we next want to know what other installations are available as options.
 
@@ -26,7 +22,7 @@ Having determined what version of python we are working with, we next want to kn
 ```python
 !pyenv install --list | grep "3.9"
 ```
-
+```python
       3.9.0
       3.9-dev
       3.9.1
@@ -37,7 +33,7 @@ Having determined what version of python we are working with, we next want to kn
       miniconda-3.9.1
       miniconda3-3.9.1
       miniconda3-3.9-4.9.2
-
+```
 
 Let's try installing the latest 2 versions, Python 3.9.4 and 3.9.5
 
