@@ -13,12 +13,9 @@ First, we see what python version we're currently using, and where it is located
 !python -V
 ```
 
-<div style="background-color: rgb(227, 227, 227);">
-```python
-Python 3.8.5
 ```
-</div>
-
+> Python 3.8.5
+```
 
 Having determined what version of python we are working with, we next want to know what other installations are available as options.
 
