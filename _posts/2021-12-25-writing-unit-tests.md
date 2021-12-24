@@ -1,3 +1,15 @@
+---
+layout: post
+title: Unit Tests (Basics)
+categories: []
+tags: []
+description: Basics of unit testing with unittest
+published: true
+fullview: false
+comments: true
+author: Yong Jian
+---
+
 While production ML bears a close resemblance to the issues faced in traditional software engineering, there are 2 additional variables when dealing with ML systems; 1) your data, and 2) your model. Not only does your software layer need to work, you also need to deal with external variability from the domain where you deploy your model.
 
 A major part of making ML reliable is simply to incorporate unit tests as part of your production pipeline, so as to ensure edge cases do not derail the model. In this post, I will describe a basic unit testing process using python's built in `unittest` which helped me understand the testing process a little better.
