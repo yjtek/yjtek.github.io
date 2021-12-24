@@ -24,16 +24,16 @@ Having determined what version of python we are working with, we next want to kn
 !pyenv install --list | grep "3.9"
 ```
 ```
-  3.9.0
-  3.9-dev
-  3.9.1
-  3.9.2
-  3.9.3
-  3.9.4
-  3.9.5
-  miniconda-3.9.1
-  miniconda3-3.9.1
-  miniconda3-3.9-4.9.2
+> 3.9.0
+> 3.9-dev
+> 3.9.1
+> 3.9.2
+> 3.9.3
+> 3.9.4
+> 3.9.5
+> miniconda-3.9.1
+> miniconda3-3.9.1
+> miniconda3-3.9-4.9.2
 ```
 
 Let's try installing the latest 2 versions, Python 3.9.4 and 3.9.5
@@ -44,38 +44,35 @@ Let's try installing the latest 2 versions, Python 3.9.4 and 3.9.5
 !pyenv install 3.9.5 --f
 ```
 ```
-python-build: use openssl@1.1 from homebrew
-python-build: use readline from homebrew
-Downloading Python-3.9.4.tar.xz...
--> https://www.python.org/ftp/python/3.9.4/Python-3.9.4.tar.xz
-Installing Python-3.9.4...
-python-build: use readline from homebrew
-python-build: use zlib from xcode sdk
-Installed Python-3.9.4 to /Users/yongjian.tek/.pyenv/versions/3.9.4
-
-python-build: use openssl@1.1 from homebrew
-python-build: use readline from homebrew
-Installing Python-3.9.5...
-python-build: use readline from homebrew
-python-build: use zlib from xcode sdk
-Installed Python-3.9.5 to /Users/yongjian.tek/.pyenv/versions/3.9.5
+> python-build: use openssl@1.1 from homebrew
+> python-build: use readline from homebrew
+> Downloading Python-3.9.4.tar.xz...
+> -> https://www.python.org/ftp/python/3.9.4/Python-3.9.4.tar.xz
+> Installing Python-3.9.4...
+> python-build: use readline from homebrew
+> python-build: use zlib from xcode sdk
+> Installed Python-3.9.4 to /Users/yongjian.tek/.pyenv/versions/3.9.4
+> 
+> python-build: use openssl@1.1 from homebrew
+> python-build: use readline from homebrew
+> Installing Python-3.9.5...
+> python-build: use readline from homebrew
+> python-build: use zlib from xcode sdk
+> Installed Python-3.9.5 to /Users/yongjian.tek/.pyenv/versions/3.9.5
 ``` 
-
-
 
 ```python
 # !ls ~/.pyenv/versions/
 !pyenv versions
 ```
 ```
-  system
-* 3.8.5 (set by /Users/yongjian.tek/Desktop/.python-version)
-  3.9.4
-  3.9.5
+> system
+> * 3.8.5 (set by /Users/yongjian.tek/Desktop/.python-version)
+> 3.9.4
+> 3.9.5
 ```
 
 As with installation, removing versions is also trivial. There are 2 ways of doing this, though using the `pyenv uninstall` approach will almost certainly save you the grief of removing something accidentally.
-
 
 ```bash
 # !rm -rf ~/.pyenv/versions/3.9.4
@@ -104,10 +101,10 @@ Notice how, although the default global python version is 3.9.5, we are able to 
 !pyenv versions
 ```
 ```
-  system
-  3.8.5
-  3.9.4
-* 3.9.5 (set by /Users/yongjian.tek/Desktop/yjtek.github.io/_jupyter/.python-version)
+> system
+> 3.8.5
+> 3.9.4
+> * 3.9.5 (set by /Users/yongjian.tek/Desktop/yjtek.github.io/_jupyter/.python-version)
 ```
 
 
@@ -115,23 +112,25 @@ Notice how, although the default global python version is 3.9.5, we are able to 
 !pyenv virtualenv 3.8.5 some_older_project
 ```
 
-    Looking in links: /var/folders/14/t3c5f7js5zg7c3c7fh9lbgmm0000gr/T/tmpj1joryw0
-    Requirement already satisfied: setuptools in /Users/yongjian.tek/.pyenv/versions/3.8.5/envs/some_older_project/lib/python3.8/site-packages (47.1.0)
-    Requirement already satisfied: pip in /Users/yongjian.tek/.pyenv/versions/3.8.5/envs/some_older_project/lib/python3.8/site-packages (20.1.1)
-
+```
+> Looking in links: /var/folders/14/t3c5f7js5zg7c3c7fh9lbgmm0000gr/T/tmpj1joryw0
+> Requirement already satisfied: setuptools in /Users/yongjian.tek/.pyenv/versions/3.8.5/envs/some_older_project/lib/python3.8/site-packages (47.1.0)
+> Requirement already satisfied: pip in /Users/yongjian.tek/.pyenv/versions/3.8.5/envs/some_older_project/lib/python3.8/site-packages (20.1.1)
+```
 
 
 ```bash
 !pyenv versions
 ```
 
-      system
-      3.8.5
-      3.8.5/envs/some_older_project
-      3.9.4
-    * 3.9.5 (set by /Users/yongjian.tek/Desktop/yjtek.github.io/_jupyter/.python-version)
-      some_older_project
-
+```
+> system
+> 3.8.5
+> 3.8.5/envs/some_older_project
+> 3.9.4
+> * 3.9.5 (set by /Users/yongjian.tek/Desktop/yjtek.github.io/_jupyter/.python-version)
+> some_older_project
+```
 
 Activating the new environment is trivial, and you can then do the usual `pip install` commands without fear of messing up external dependencies!
 
