@@ -12,9 +12,12 @@ First, we see what python version we're currently using, and where it is located
 ```bash
 !python -V
 ```
-```
+<div style="background-color: rgb(50, 50, 50);">
+``
 Python 3.8.5
-```
+``
+</div>
+
 
 Having determined what version of python we are working with, we next want to know what other installations are available as options.
 
