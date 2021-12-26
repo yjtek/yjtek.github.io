@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 Bit of a lighter post after the MCMC series. Came across this article on the waiting time paradox, and I thought it would be a good chance to dosomething light-hearted amidst this COVID outbreak.
 

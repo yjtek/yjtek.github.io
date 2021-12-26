@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 In an [earlier post](/2020/03/01/markov-chain-monte-carlo-mcmc-metropolis-hastings/), I discussed the basic idea of MCMC methods, and provided an overview of the Metropolis algorithm. In this section, I'll jump straight into the motivation for Gibbs Sampling, and an overview of how the algorithm works.
 

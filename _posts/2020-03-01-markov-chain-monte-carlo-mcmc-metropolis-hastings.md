@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 I’ve been meaning to do a proper introduction to MCMC piece for a while now, but a crippling ignorance of how MCMC actually works has thus far stymied me. So this paper by Ravenwaaij et al. has pretty much been a god-send. I'm building up towards a piece experimenting with Kay Brodersen's `CausalImpact` package, so will be an intermediate signpost on that journey. 
 

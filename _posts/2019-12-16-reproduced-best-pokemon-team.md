@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 Came across this fairly interesting post recently. Given that there are 18 types of pokemon, some of which are super-effective/not very effective against each other, how do we pick a pokemon team combination that maximises effectiveness against the bulk of other teams? We take in a base dataset showing the effects from each 18*18 attack/defence pair. 0.5 indicates a not very effective attack, 1 indicates a normal attack, and 2 indicates a super effective attack. 
 

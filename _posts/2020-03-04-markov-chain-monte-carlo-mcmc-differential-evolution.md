@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 In two previous blog posts, we covered the basics of MCMC and 2 common implementations - [Metropolis-Hastings Algorithm](/2020/03/01/markov-chain-monte-carlo-mcmc-metropolis-hastings/) <sup id="a1">[1](#f1)</sup>, and [Gibbs Sampling](/2020/03/03/markov-chain-monte-carlo-mcmc-gibbs-sampling/). In this post, I will discuss the last algorithm discussed in the Ravenzwaaij paper cited above - Differential Evolution (DE).
 

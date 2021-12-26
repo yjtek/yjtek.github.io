@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 While production ML bears a close resemblance to the issues faced in traditional software engineering, there are 2 additional variables when dealing with ML systems; 1) your data, and 2) your model. Not only does your software layer need to work, you also need to deal with external variability from the domain where you deploy your model.
 

@@ -8,7 +8,9 @@ published: true
 fullview: false
 comments: true
 author: Yong Jian
+image: /assets/images/communication-4871207.jpg
 ---
+
 
 This short post will explore the implications of random walk processes in inducing spurious correlations and false positives in hypothesis testing. 
 
