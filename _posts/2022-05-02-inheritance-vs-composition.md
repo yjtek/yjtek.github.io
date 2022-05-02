@@ -11,8 +11,6 @@ author: Yong Jian
 image: /assets/images/communication-4871207.jpg
 ---
 
-*Adapted from https://realpython.com/inheritance-composition-python/*
-
 Just past the 1 year mark, I am starting to run into problems with the software design decisions I've made. When looking through old code, a lot of the stuff I've written is very poorly designed, making things either (i) not understandable, and/or (ii) not reusable, which heavily hampers productivity. This is particularly significant for me, because many things in day to day DS work is repeated, and abstracting this away (or at least making it easier to reuse components) would make iterations significantly easier and faster. 
 
 It is in this spirit that I am writing this post on software design, comparing composition and inheritance in OOP.
@@ -192,3 +190,5 @@ class BlueSquare(Square):
 ## Conclusion 
 
 This was a brief introduction to some interesting ideas to consider when designing a codebase. The TL;DR for this post is basically to avoid coupling classes that have no reason to be coupled, else you will have to pay the price down the line.
+
+*Adapted from https://realpython.com/inheritance-composition-python/*
