@@ -1,4 +1,15 @@
-# Composition, Inheritance, and Code Design
+---
+layout: post
+title: Composition, Inheritance, and Code Design
+categories: []
+tags: []
+description: Difference between Composition and Inheritance in OOP
+published: true
+fullview: false
+comments: true
+author: Yong Jian
+image: /assets/images/communication-4871207.jpg
+---
 
 *Adapted from https://realpython.com/inheritance-composition-python/*
 
