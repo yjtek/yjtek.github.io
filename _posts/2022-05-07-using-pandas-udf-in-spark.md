@@ -11,9 +11,9 @@ author: Yong Jian
 image: /assets/images/communication-4871207.jpg
 ---
 
-# Introduction
-
 As data flows get larger and more detailed, Spark has basically become an absolute necessity to deal with larger datasets. Working on datasets in the order of `10e9` rows is basically wishful thinking without Spark at the moment. And thankfully, for all unilingual plebs like myself, the Spark team has been kind enough to implement a Python API (Pyspark) on top of the Java/Scala interface, which makes the power of the distributed engine available for wider use. 
+
+# Introduction
 
 In iterations of Spark prior to Spark 2.3, one very major drawback was the reliance on Spark's built in functions for ML tasks, since it was basically impossible to apply Python's wide variety of libraries/functions within Spark. Yes, I know there was the option of writing a custom `udf` to be used by spark, but 2 bottlenecks restricted its applicability: (i) UDFs prior to Spark 3 worked on a one-row-at-a-time basis, which created a large invocation overhead, and (ii) serialization/deserialization of data from/to python was basically impossible on a large scale.
 
