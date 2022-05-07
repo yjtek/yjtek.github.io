@@ -11,37 +11,6 @@ author: Yong Jian
 image: /assets/images/communication-4871207.jpg
 ---
 
-<!-- 
-```
-python 
-!apt-get install openjdk-8-jdk-headless -qq > /dev/null
-!wget -q https://archive.apache.org/dist/spark/spark-3.2.1/spark-3.2.1-bin-hadoop2.7.tgz
-!tar xf spark-3.2.1-bin-hadoop2.7.tgz
-!pip install -q findspark
-
-import os
-os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-8-openjdk-amd64"
-os.environ["SPARK_HOME"] = "/content/spark-3.2.1-bin-hadoop2.7"
-
-import findspark
-findspark.init()
-
-from pyspark.sql import SparkSession
-spark = SparkSession.builder\
-        .master("local")\
-        .appName("Colab")\
-        .config('spark.ui.port', '4050')\
-        .getOrCreate()
-
-from pyspark.sql import functions as F
-from pyspark.sql import types as T
-from pyspark.sql import window as W
-
-import pandas as pd
-from scipy import stats
-```
--->
-
 # Introduction
 
 As data flows get larger and more detailed, Spark has basically become an absolute necessity to deal with larger datasets. Working on datasets in the order of `10e9` rows is basically wishful thinking without Spark at the moment. And thankfully, for all unilingual plebs like myself, the Spark team has been kind enough to implement a Python API (Pyspark) on top of the Java/Scala interface, which makes the power of the distributed engine available for wider use. 
@@ -1195,3 +1164,4 @@ Thus far, I have only spoken about the application of this in 1 direction; where
 
 In this short post, I have listed and applied the various methods of applying pandas onto a spark dataframe. Whether you are trying to apply some standard python code to a spark dataframe (pandas function API), or a spark column (pandas udf), pyspark has nicely provided the tools to meet your needs.
 
+*Adapted from [Spark Documentation](https://spark.apache.org/docs/latest/api/python/user_guide/sql/arrow_pandas.html#pandas-udfs-a-k-a-vectorized-udfs)*
