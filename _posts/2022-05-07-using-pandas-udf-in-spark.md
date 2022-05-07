@@ -11,7 +11,7 @@ author: Yong Jian
 image: /assets/images/communication-4871207.jpg
 ---
 
-As data flows get larger and more detailed, Spark has basically become an absolute necessity to deal with larger datasets. Working on datasets in the order of `10e9` rows is basically wishful thinking without Spark at the moment. And thankfully, for all unilingual plebs like myself, the Spark team has been kind enough to implement a Python API (Pyspark) on top of the Java/Scala interface, which makes the power of the distributed engine available for wider use. 
+As data flows get larger and more detailed, Spark has basically become an absolute necessity to deal with larger datasets. Working on datasets in the order of `10e9` rows is basically wishful thinking without Spark at the moment. And thankfully, for all unilingual plebs like myself, the Spark team has been kind enough to implement a Python API (Pyspark) on top of the Java/Scala interface, which makes the power of the distributed engine available for wider use. In this short post, I want to detail the various APIs available in Pyspark the can be used for applying functions outside of Spark onto Spark data,
 
 # Introduction
 
