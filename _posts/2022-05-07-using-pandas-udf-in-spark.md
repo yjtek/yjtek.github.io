@@ -1186,9 +1186,9 @@ schema = T.StructType([
     +------+--------+-------+---------+
     
 
+Thus far, I have only spoken about the application of this in 1 direction; where you already have some Python code that you want to apply to some Spark dataframe. Of course, the other (and much more powerful) way to think about this is that you can now make use of Spark's computation backend whenever you have a Pandas dataframe that is too large to run on single threaded Python **with pretty much no change in code**. This means no more messing around with trying to set up parallel python instances, or ensuring syncronicity across various executors! 
 
 # Conclusion
 
-In this short post, I have listed and applied the various ways of applying pandas onto a spark dataframe. Whether you are trying to apply some standard python code to a spark dataframe (pandas function API), or a spark column (pandas udf), spark 3 has all the tools readily available for you to do this.
+In this short post, I have listed and applied the various methods of applying pandas onto a spark dataframe. Whether you are trying to apply some standard python code to a spark dataframe (pandas function API), or a spark column (pandas udf), pyspark has nicely provided the tools to meet your needs.
 
-Thus far, I have only spoken about the application of this in 1 direction; where you already have some Python code that you want to apply to some Spark dataframe. The other way to think about this is that, whenever you have a Pandas dataframe that is too large to run on single threaded Python, you can simply convert that into a spark dataframe and run it on spark's distributed engine **with pretty much no code change**. As someone who encounters this issue on multiple occasions, this is a huge gamechanger.
