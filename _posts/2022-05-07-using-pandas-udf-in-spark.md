@@ -41,11 +41,11 @@ from scipy import stats
 
 # Introduction
 
-As data flows get larger and more detailed, Spark has basically become an absolute necessity to deal with these issues. Trying to deal with datasets in the order of 10e9 rows is basically wishful thinking without Spark. Thankfully for all unilingual plebs like myself, the Spark team has been kind enough to implement a Python API (Pyspark) on top of the Java/Scala interface, which makes the power of the distributed engine available for wider use. 
+As data flows get larger and more detailed, Spark has basically become an absolute necessity to deal with larger datasets. Working on datasets in the order of `10e9` rows is basically wishful thinking without Spark at the moment. And thankfully, for all unilingual plebs like myself, the Spark team has been kind enough to implement a Python API (Pyspark) on top of the Java/Scala interface, which makes the power of the distributed engine available for wider use. 
 
-In iterations of Spark prior to Spark 2.3, one very major drawback was the reliance on Spark's built in functions for ML tasks, since it was basically impossible to apply Python's wide variety of libraries/functions within Spark. Yes, you could declare a custom `udf` and call that on a Spark dataframe, but UDFs prior to Spark 3 worked on a one-row-at-a-time basis, which created a huge serialization/deserialization bottleneck with large invocation overhead.
+In iterations of Spark prior to Spark 2.3, one very major drawback was the reliance on Spark's built in functions for ML tasks, since it was basically impossible to apply Python's wide variety of libraries/functions within Spark. Yes, I know there was the option of writing a custom `udf` to be used by spark, but 2 bottlenecks restricted its applicability: (i) UDFs prior to Spark 3 worked on a one-row-at-a-time basis, which created a large invocation overhead, and (ii) serialization/deserialization of data from/to python was basically impossible on a large scale.
 
-Then Apache Arrow happened, and the world changed. Instead of the `udf()` function, `pandas_udf()` now allows for **vectorised** UDFs, all while keeping serialization costs to a minimum. Don't take my word for it, just look at the head-to-head comparison below:
+Then Apache Arrow happened, and the world changed. Instead of the `udf()` function, the new `pandas_udf()` API now allows for **vectorised** UDFs, all while keeping serialization costs to a minimum. Don't take my word for it, just look at the head-to-head comparison below:
 
 
 ```python
@@ -86,11 +86,6 @@ def pandas_cdf_2(v: pd.Series) -> pd.Series:
     return pd.Series(stats.norm.cdf(v))
 ```
 
-    /content/spark-3.2.1-bin-hadoop2.7/python/pyspark/sql/pandas/functions.py:392: UserWarning: In Python 3.6+ and Spark 3.0+, it is preferred to specify type hints for pandas UDF instead of specifying pandas UDF type which will be deprecated in the future releases. See SPARK-28264 for more details.
-      "in the future releases. See SPARK-28264 for more details.", UserWarning)
-
-
-
 ```python
 %%timeit -r1 -n1
 df.withColumn('cumulative_probability', cdf(df.v)).agg(F.count(F.col('cumulative_probability'))).show()
@@ -127,7 +122,7 @@ For a million row dataset doing a basic cdf, the time taken goes from 83s to 0.5
 
 # From Pyspark to Pandas
 
-We'll use the following dataset for the sections below
+In the spirit of doing things faster better cheaper, I want to show how we can use each Spark's API can be used in day-to-day computation to exploit this massive speed up. For simplicity, we'll use the following synthetic dataset in the sections below
 
 
 ```python
@@ -150,9 +145,9 @@ sdf.show(5)
 
 ## Vectorised user defined functions (UDFs) with pandas_udf()
 
-As you can imagine, many things that were not previously viable are now viable thanks to the speed provided by `pandas_udf()`, with a small caveat. Notice how, in the `cdf()` example above, the UDF operated on each value in a series independently. What happens when we have more complex uses? e.g. If I want to standardise a column? Or I want to aggregate by groups within a window? The bad news is that the pandas_udf API does not know what your intentions are when you define a UDF, but it does allow you to communicate your intentions up front. 
+As you can imagine, many things that were not previously viable are now viable thanks to the speed provided by `pandas_udf()`, with a small caveat. Notice how, in the `cdf()` example above, the UDF operated on each value in a series independently. What happens when we have more complex uses? e.g. If I want to standardise a column? Or I want to aggregate by groups within a window? Or I want to apply the function to the entire dataframe? 
 
-Prior to spark 3, this was done via the implementation of various `PandasUDFType`s. You specify a `PandasUDFType.XXX` as an argument in `pandas_udf`, and this informs Spark what the UDF is expected to produce. It quickly became clear that this implementation was not scalable (see [this presentation](https://www.iteblog.com/ppt/sparkaisummit-north-america-2020-iteblog/pandas-udf-and-python-type-hint-in-apache-spark-30-iteblog.com.pdf) for details). 
+The bad news is that the pandas_udf API does not know what your intentions are when you define a UDF, but it does allow you to communicate your intentions up front. Prior to spark 3, this was done via the implementation of various `PandasUDFType`s. You specify a `PandasUDFType.XXX` as an argument in `pandas_udf`, and this informs Spark what the UDF is expected to produce. It quickly became clear that this implementation was not scalable (see [this presentation](https://www.iteblog.com/ppt/sparkaisummit-north-america-2020-iteblog/pandas-udf-and-python-type-hint-in-apache-spark-30-iteblog.com.pdf) for details). 
 
 In the latest Spark 3 implementation, we make use of Python's type hints (available since 3.6X) to tell Spark what we expect from the UDF application, and Spark will intelligently map your function to a UDFType under the hood. The following type hints are available, and an example is provided for each of them below:
 
@@ -309,15 +304,14 @@ Internally, the pandas function APIs work on Pyspark `DataFrame` objects, as opp
 
 ### Group Map
 
+In this case, a `Group Map` type aggregation simply returns the same spark dataframe with the appropriate function applied. This is the main application of the pandas function API, and will probably cover like 95% of all uses.
+
 A `split-apply-combine` procedure is happening under the hood: 
   - The spark dataframe is split according to a groupBy
   - We call an `applyInPandas` to apply the defined function onto the split dataframe, which formats the output to the specified schema
   - The output from the underlying pandas executors are recombined into a spark dataframe
 
-In this case, a `Group Map` type aggregation simply returns the same spark dataframe with the appropriate function applied.
-
 Note that in the `split` phase, all data in a group is loaded onto memory, and this can cause OOM exceptions in pandas workers if group sizes are skewed/large.
-
 
 ```python
 ## Compute without aggregation by group
@@ -408,8 +402,7 @@ sdf.groupBy('index', F.ceil(F.col('col1')/2)).applyInPandas(sum_func, schema=sch
 
 ### Map
 
-This is to the group map in the same way as the Iterator of Series to Iterator of Series is similar to Series to Series. The function is applied row by row, allowing you to initialize some state
-
+This is to the group map API as the Iterator of Series to Iterator of Series UDF type is similar to Series to Series UDF type. The function is applied row by row, allowing you to initialize some state for use in the function call.
 
 ```python
 def add_running_number(pdf):
@@ -438,12 +431,9 @@ sdf.mapInPandas(add_running_number, schema).show(3)
     only showing top 3 rows
     
 
-
 ### Co-grouped Map
 
-Co-grouped map allows you to apply a function to 2 dataframes (when needed). There has only been 1 use identified for this in the docs, which is the use of joins that are available in pandas, but not available in pyspark. 
-
-Specifically, when dealing with time series, we would like to make use of `merge_asof` to join on the nearest key, instead of on equal keys. Let's look at an example in pandas:
+Co-grouped map allows you to apply a function to 2 dataframes (when needed). There has only been 1 use identified for this in the docs, which is the application of `merge_asof` in pandas, since it has no pyspark equivalent. Specifically, we want to make use of `merge_asof` to join on the nearest key, instead of on equal keys. Let's look at an example in pandas:
 
 
 ```python
