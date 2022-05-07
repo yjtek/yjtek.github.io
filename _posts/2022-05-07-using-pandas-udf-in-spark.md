@@ -1,9 +1,9 @@
 ---
 layout: post
-title: Composition, Inheritance, and Code Design
+title: How to apply Pandas functions in Spark
 categories: []
 tags: []
-description: Difference between Composition and Inheritance in OOP
+description: 
 published: true
 fullview: false
 comments: true
@@ -11,7 +11,7 @@ author: Yong Jian
 image: /assets/images/communication-4871207.jpg
 ---
 
-```python
+<!-- ```python 
 !apt-get install openjdk-8-jdk-headless -qq > /dev/null
 !wget -q https://archive.apache.org/dist/spark/spark-3.2.1/spark-3.2.1-bin-hadoop2.7.tgz
 !tar xf spark-3.2.1-bin-hadoop2.7.tgz
@@ -37,7 +37,7 @@ from pyspark.sql import window as W
 
 import pandas as pd
 from scipy import stats
-```
+``` -->
 
 # Introduction
 
