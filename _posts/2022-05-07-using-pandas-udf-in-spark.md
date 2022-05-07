@@ -45,7 +45,7 @@ As data flows get larger and more detailed, Spark has basically become an absolu
 
 In iterations of Spark prior to Spark 2.3, one very major drawback was the reliance on Spark's built in functions for ML tasks, since it was basically impossible to apply Python's wide variety of libraries/functions within Spark. Yes, you could declare a custom `udf` and call that on a Spark dataframe, but UDFs prior to Spark 3 worked on a one-row-at-a-time basis, which created a huge serialization/deserialization bottleneck with large invocation overhead.
 
-Then Apache Arrow happened, and the world changed. Instead of the `udf()` function, `pandas_udf()` now allows for **vectorised** UDFs, all while keeping serialization costs to a minimum. Don't take my work for it, just compare the speed directly
+Then Apache Arrow happened, and the world changed. Instead of the `udf()` function, `pandas_udf()` now allows for **vectorised** UDFs, all while keeping serialization costs to a minimum. Don't take my word for it, just look at the head-to-head comparison below:
 
 
 ```python
