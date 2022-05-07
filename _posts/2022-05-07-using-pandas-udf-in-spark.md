@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to apply Pandas functions in Spark
+title: Applying Pandas in Spark
 categories: []
 tags: []
 description: 
