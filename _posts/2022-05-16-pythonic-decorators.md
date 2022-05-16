@@ -371,3 +371,5 @@ class Handphone:
 # Conclusion
 
 Decorators are an interesting set of tools to make your existing code a lot more Pythonic, simply by abstracting a lot of the coding away from the main class. While only 3 have been covered here, I hope this inspired some ideas for how your code could be made cleaner and more maintainable by incorporating this design mechanism.
+
+*Adapted from [Lynn Kwong](https://betterprogramming.pub/how-to-use-the-magical-staticmethod-classmethod-and-property-decorators-in-python-e42dd74e51e7) and [realpython](https://realpython.com/python-property/#putting-pythons-property-into-action)*
