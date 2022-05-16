@@ -11,9 +11,12 @@ author: Yong Jian
 image: /assets/images/communication-4871207.jpg
 ---
 
+
+Was in the process of refactoring some old code, and I noticed a bunch of repetitive code blocks I previously wrote that were pretty shabbily written. Some additional Googling has threw up an elegant solution; making use of Python built in decorators for neater code. 
+
 # Introduction
 
-Was in the process of refactoring some old code, and I noticed a bunch of repetitive code blocks I previously wrote that were pretty shabbily written. Some additional Googling has threw up an elegant solution; making use of Python built in decorators for neater code. This post will discuss 3 pretty common magic methods in Python; (i) `@staticmethod`, (ii) `@classmethod`, and (iii) `@property`. 
+This post will discuss 3 pretty common magic methods in Python; (i) `@staticmethod`, (ii) `@classmethod`, and (iii) `@property`. 
 
 `@staticmethod` and `@classmethod` are pretty straightforward, so I'll discuss them in the same section. At the same time, I will discuss the `@property` method in a little more depth.
 
