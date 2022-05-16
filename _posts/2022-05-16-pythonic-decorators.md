@@ -20,7 +20,7 @@ This post will discuss 3 pretty common magic methods in Python; (i) `@staticmeth
 
 `@staticmethod` and `@classmethod` are pretty straightforward, so I'll discuss them in the same section. At the same time, I will discuss the `@property` method in a little more depth.
 
-# `@classmethod` / `@staticmethod`
+# @classmethod / @staticmethod
 
 In this section, I will provide an example of when we should use a `@classmethod` vs a `@staticmethod`.
 
@@ -85,7 +85,7 @@ print(iphone_from_iphone_object.number)
     234567890
 
 
-# `@property`
+# @property
 
 ## Basic Implementation
 
