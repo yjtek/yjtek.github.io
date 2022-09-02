@@ -11,8 +11,8 @@ description: > # this means to ignore newlines until "email:"
 # email: yongjian.tek@gmail.com
 #blog logo
 #logo: "/assets/images/df_logo.jpg"
-logo: '/assets/images/blog_icon.png'
-# logo: '/assets/images/stablediffusion_icon.png'
+# logo: '/assets/images/blog_icon.png'
+logo: '/assets/images/stablediffusion_icon.png'
 float_logo: true # true, false (default)
 
 # blog cover
