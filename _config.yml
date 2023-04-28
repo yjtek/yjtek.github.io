@@ -24,6 +24,7 @@ author: 'YJ'
 author_image: "/assets/images/stablediffusion_icon.png"
 
 paginate:	5
+usemathjax : true
 
 # social icons and sharing options
 social:
