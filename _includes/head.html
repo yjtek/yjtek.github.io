@@ -1,7 +1,7 @@
 <head>
   <!-- https://docs.mathjax.org/en/v2.7-latest/options/preprocessors/tex2jax.html -->
   <!-- <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script> -->  
-  <!--displayMath: [ ['\[', '\]'] ],-->
+  <!--displayMath: [ ['\[', '\]'] ], processEnvironments: true-->
   <script type="text/x-mathjax-config">
     MathJax.Hub.Config({
       TeX: {
@@ -10,10 +10,9 @@
         }
       },
       tex2jax: {
-      inlineMath: [ ['$', '$'] ],
-      processEscapes: true,
-      processEnvironments: true
-    }
+        inlineMath: [ ['$', '$'] ],
+        processEscapes: true,
+      }
   });  
   </script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
