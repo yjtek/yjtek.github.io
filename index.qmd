@@ -1,5 +1,6 @@
 ---
 title: "Posts"
+body-classes: home-listing
 listing:
   contents: posts
   sort: "date desc"
@@ -10,4 +11,31 @@ listing:
   feed: true
 page-layout: full
 title-block-banner: false
+include-after-body:
+  text: |
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const catBox = document.querySelector("#quarto-margin-sidebar .quarto-listing-category");
+        const listing = document.querySelector(".quarto-listing");
+        const actions = listing && listing.querySelector(".listing-actions-group");
+        if (!catBox || !listing) return;
+
+        const details = document.createElement("details");
+        details.className = "categories-collapse";
+        if (window.location.hash.includes("category=")) {
+          details.open = true;
+        }
+
+        const summary = document.createElement("summary");
+        summary.textContent = "Categories";
+        details.appendChild(summary);
+        details.appendChild(catBox);
+
+        if (actions && actions.parentNode) {
+          actions.parentNode.insertBefore(details, actions.nextSibling);
+        } else {
+          listing.prepend(details);
+        }
+      });
+    </script>
 ---
