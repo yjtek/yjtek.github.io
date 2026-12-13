@@ -1,0 +1,15 @@
+---
+title: "About"
+image: assets/images/stablediffusion_icon.png
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/yjtek
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/tekyongjian/
+---
+
+Writing about data science, probability, math, and software engineering.

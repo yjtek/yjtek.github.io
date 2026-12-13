@@ -1,0 +1,18 @@
+/* Clean, readable technical blog styling */
+body {
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.quarto-title-block .quarto-title-banner {
+  margin-bottom: 1.5rem;
+}
+
+pre.sourceCode {
+  border-radius: 6px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}

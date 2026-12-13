@@ -1,7 +1,0 @@
-- pyenv
-    - can just choose directly from the notebook kernel selector
-
-- create markdown from notebook
-    - jupyter nbconvert --to markdown ./_jupyter/2020-03-01-markov-chain-monte-carlo-mcmc-metropolis-hastings.ipynb --output-dir ./assets/article_images
-    - jupyter nbconvert --to markdown ./_jupyter/2022-05-02-inheritance-vs-composition.ipynb --output-dir ./assets/article_images
-    - jupyter nbconvert --to markdown ./_jupyter/2022-05-07-using-pandas-udf-in-spark.ipynb --output-dir ./_posts

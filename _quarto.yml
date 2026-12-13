@@ -1,0 +1,31 @@
+project:
+  type: website
+
+website:
+  title: "YJ"
+  description: "Notes on data science, statistics, math, and software engineering."
+  site-url: https://yjtek.github.io
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/yjtek
+      - icon: linkedin
+        href: https://www.linkedin.com/in/tekyongjian/
+      - icon: rss
+        href: index.xml
+  search: true
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-copy: true
+    code-fold: show
+    highlight-style: github
+
+execute:
+  enabled: false
