@@ -12,4 +12,4 @@ about:
       href: https://www.linkedin.com/in/tekyongjian/
 ---
 
-Writing about data science, probability, math, and software engineering.
+Read at your own risk
