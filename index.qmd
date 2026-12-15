@@ -37,8 +37,12 @@ include-in-header:
       body.home-listing .quarto-listing-filter {
         margin-bottom: 0 !important;
       }
+      body.home-listing .quarto-listing-container-default {
+        margin-right: 0 !important;
+      }
       .categories-dropdown {
         position: relative;
+        margin: 0 !important;
       }
       .categories-dropdown > summary {
         display: inline-flex;
